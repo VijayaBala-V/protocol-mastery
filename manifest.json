@@ -1,0 +1,11 @@
+{
+  "name": "PROTOCOL MASTERY — Semiconductor Engineering Platform",
+  "short_name": "Protocol Mastery",
+  "description": "Offline-first semiconductor protocol, RTL, CDC, FIFO/RAM, FSM, and interview mastery platform.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070c17",
+  "theme_color": "#070c17",
+  "orientation": "any"
+}
